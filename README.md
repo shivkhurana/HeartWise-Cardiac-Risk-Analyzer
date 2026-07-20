@@ -7,7 +7,7 @@ HeartWise is a full-stack AI application that predicts cardiac risk using a **Mu
 - **Shiv Khurana** (Lead & System Architect)
 - **Vaibhav Singh** (ML & Data Engineer)
 - **Akshit Bahuguna** (XAI Specialist)
-- **Vaibhav Bisht** (Frontend & UX Developer)
+- **Vaibhav Singh Bisht** (Frontend & UX Developer)
 
 ### 🏗️ Tech Stack
 - **Frontend:** React.js, Tailwind CSS, Vite
